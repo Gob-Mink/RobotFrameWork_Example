@@ -13,9 +13,9 @@ Suite Teardown   End App Test
 ${LOGIN-IN-WITH-MIMI}   id=io.mimi.ht:id/alreadyHaveTv
 ${ENTER_EMAIL}    id=io.mimi.ht:id/loginEmail
 ${ENTER_PASSWORD}    id=io.mimi.ht:id/loginPassword
-${USERNAME}     your_new_qa@protonmail.com
-${PASSWORD}     QA!2345678
-${INCORRECT_PASSWORD}   QA!2345679
+${USERNAME}     email@example_email.com
+${PASSWORD}     not_a_real_password
+${INCORRECT_PASSWORD}   not_a_real_password
 ${LOGIN_BUTTON}     id=io.mimi.ht:id/loginButton
 ${NAME_HEARING_TEST}    EarsForFears
  
