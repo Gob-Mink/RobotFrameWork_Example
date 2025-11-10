@@ -1,4 +1,4 @@
-# Mimi Testing Challenge
+# HarmoniQA
 
 ## Objective
 
